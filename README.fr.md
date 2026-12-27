@@ -86,6 +86,12 @@ Le symbole de Thread de l'icône de la barre des menus et du badge de l'icône d
 d'après le logo du Thread Group (Wikimedia Commons, `Thread_Group_wordmark.svg`, domaine public) ;
 Thread est une marque du Thread Group.
 
+## Licence
+
+[MIT](LICENSE) : chacun peut utiliser, modifier et vendre ce projet, à condition de garder la mention
+d'auteur et de licence. Le nom et le logo du projet n'en font pas partie. Les noms et logos de
+Thread et de Zigbee appartiennent à leurs titulaires et n'en font pas partie non plus.
+
 ## Ce que le Mac peut voir
 
 Le Mac n'a pas de radio Thread : l'app **écoute** seulement le réseau local.
